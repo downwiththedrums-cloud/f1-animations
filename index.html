@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>F1 Animations · How we make them</title>
+<link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="bar">
+    <a class="logo" href="#top" aria-label="F1 Animations, top of page">
+      <svg viewBox="0 0 40 40" aria-hidden="true">
+        <rect x="9" y="3" width="22" height="34" rx="2.5" fill="none" stroke="#fff" stroke-width="2.2"/>
+        <circle cx="20" cy="11" r="3.6" fill="#c49a45"/>
+        <circle cx="20" cy="25" r="7.5" fill="none" stroke="#c49a45" stroke-width="2.4"/>
+        <circle cx="20" cy="25" r="2.6" fill="#fff"/>
+      </svg>
+      <span><b>F1 Animations</b><small>How we make them · Neil De'Leo</small></span>
+    </a>
+    <span class="updated">Sound-system explainers</span>
+  </div>
+</header>
+
+<div class="app" id="top">
+  <nav class="side" aria-label="Sections">
+    <h4>Start</h4>
+    <a href="#overview"><span>Overview</span></a>
+    <h4>In progress</h4>
+    <a href="#long-feng"><span>Long Feng</span><span class="count hot">WIP</span></a>
+    <a href="#moon-stage"><span>Moon Stage</span><span class="count">WIP</span></a>
+    <h4>How it's made</h4>
+    <a href="#how-2-the-workflow-step-by-step"><span>The workflow, step by step</span></a><a href="#how-3-retention-rules-how-the-video-must-open"><span>Retention rules (how the video must open)</span></a><a href="#how-4-writing-the-script-the-illusion-of-novelty"><span>Writing the script: the illusion of novelty</span></a><a href="#how-5-tools-skills-and-plugins-all-free"><span>Tools, skills and plugins (all free)</span></a><a href="#how-6-hardware"><span>Hardware</span></a><a href="#how-7-house-rules"><span>House rules</span></a>
+    <h4>Music</h4>
+    <a href="#songs"><span>Neil's songs</span><span class="count">13</span></a>
+  </nav>
+
+  <main class="main" id="overview">
+    <section class="intro">
+      <h1>How we make F1 Animations</h1>
+      <p class="muted">Short vertical videos that show what is inside a festival sound system. The cabinets turn see-through, a heat map shows where the bass lands, and a narrator talks over Neil's own music. Everything we use is free. Below: the two episodes we're working on, the whole method step by step, and Neil's original songs.</p>
+    </section>
+
+    <section class="group" id="in-progress"><header><h2>In progress</h2><span class="pill work">Not finished</span></header>
+      <article class="card turn" id="long-feng"><div class="body"><div class="ep">
+<video controls playsinline preload="metadata" poster="media/longfeng/thumbnail.png" src="media/longfeng/long_feng_preview.mp4"></video>
+<div><div class="meta"><span class="pill turn">In progress</span></div>
+<h3>Long Feng: the Burning Man 2026 dragon stage</h3><p class="muted">Final render (v9) is done. Waiting on Neil&#x27;s OK to post.</p><ul class="facts"><li>Funktion-One Vero: 7 VX90s a side, Evo 2 fills inside the hangs, V124 subs by the booth and a tall sub tower to the left.</li><li>Hang spacing (about 20 m) measured off a DJ-set frame, using the VX90&#x27;s width as the ruler.</li><li>Opens on the 2024 wedding on the dragon. A map intro flies from the whole city down to the stage at 10:00 &amp; K.</li><li>Music: Neil&#x27;s own &quot;Inspired by NomadSim&quot; (6) into (7), joined on a bar. Voice: Kokoro bm_george.</li></ul>
+<div class="stills"><figure><a href="media/longfeng/long_feng_rig_model_vs_photo.jpg" target="_blank" rel="noopener"><img src="media/longfeng/long_feng_rig_model_vs_photo.jpg" alt="Model v9 vs a real DJ-set frame" loading="lazy"></a><figcaption>Model v9 vs a real DJ-set frame</figcaption></figure><figure><a href="media/longfeng/long_feng_layout_v4_jade.jpg" target="_blank" rel="noopener"><img src="media/longfeng/long_feng_layout_v4_jade.jpg" alt="City layout from the 2026 measurements" loading="lazy"></a><figcaption>City layout from the 2026 measurements</figcaption></figure><figure><a href="media/longfeng/long_feng_intro_frames_v3.jpg" target="_blank" rel="noopener"><img src="media/longfeng/long_feng_intro_frames_v3.jpg" alt="Map intro frames" loading="lazy"></a><figcaption>Map intro frames</figcaption></figure><figure><a href="media/longfeng/heat_subs50_all.png" target="_blank" rel="noopener"><img src="media/longfeng/heat_subs50_all.png" alt="Our sim: subs at 50 Hz (power alley)" loading="lazy"></a><figcaption>Our sim: subs at 50 Hz (power alley)</figcaption></figure><figure><a href="media/longfeng/long_feng_sub_tower_model.jpg" target="_blank" rel="noopener"><img src="media/longfeng/long_feng_sub_tower_model.jpg" alt="The triple sub tower" loading="lazy"></a><figcaption>The triple sub tower</figcaption></figure><figure><a href="media/longfeng/long_feng_cloud_cars_v3.jpg" target="_blank" rel="noopener"><img src="media/longfeng/long_feng_cloud_cars_v3.jpg" alt="Cloud art cars" loading="lazy"></a><figcaption>Cloud art cars</figcaption></figure></div></div></div></div></article><article class="card work" id="moon-stage"><div class="body"><div class="ep">
+<video controls playsinline preload="metadata" poster="media/moon/thumbnail.png" src="media/moon/moon_stage_preview.mp4"></video>
+<div><div class="meta"><span class="pill work">In progress, on hold</span></div>
+<h3>Texas Eclipse 2024 Moon Stage: the Danley rig</h3><p class="muted">V2 preview. On hold while Long Feng finishes; the speaker insides and layout are still being checked.</p><ul class="facts"><li>Danley J3-94 tops and BC subs. The insides come from Danley&#x27;s own X-ray render and a forum cutaway of the BC218.</li><li>Story: two point-source tops lose 6 dB per doubling of distance, and a straight row of subs beams a bass lane down the centre.</li><li>Sound by Know:Audio and others.</li><li>This preview uses a third-party song (Handsome Tiger, &quot;Resistance Riddim&quot;). It is not one of Neil&#x27;s.</li></ul>
+<div class="stills"><figure><a href="media/moon/stills_sheet.png" target="_blank" rel="noopener"><img src="media/moon/stills_sheet.png" alt="Stills: bass heat map, delay tent, source card" loading="lazy"></a><figcaption>Stills: bass heat map, delay tent, source card</figcaption></figure><figure><a href="media/moon/heat_map.png" target="_blank" rel="noopener"><img src="media/moon/heat_map.png" alt="Our sim: bass across the field" loading="lazy"></a><figcaption>Our sim: bass across the field</figcaption></figure></div></div></div></div></article>
+    </section>
+
+    <section class="group" id="how"><header><h2>How it's made</h2><span class="pill done">The full method</span></header>
+      <div class="doc"><h1>F1 Animations: how we make sound-system explainers</h1>
+<p>This is the shared how-to for the <strong>F1 Animations</strong> series: short vertical videos that show what is inside a festival sound system. You see a real rig at a real event, the cabinets turn see-through so you can see the drivers and horns, and a heat map shows where the bass and highs actually land on the dance floor. A narrator talks over one of Neil's own songs.</p>
+<p>It covers everything: the steps in order, the rules we learned, and every program, skill and plugin we use. <strong>Everything here is free.</strong> No paid services, API credits or subscriptions. The AI that does the building is Claude Code, on Neil's own Claude plan.</p>
+<blockquote>
+<p>Made by Neil De'Leo.</p>
+</blockquote>
+<hr />
+<h2 id="how-1-the-idea-in-one-paragraph">1. The idea in one paragraph</h2>
+<p>Pick a rig people already love (Funktion-One, Danley, a famous stage), find the one thing about it that nobody has shown, rebuild it from the maker's own CAD files, and open the video on that surprise. Our Funktion-One Res 2 explainer took off (about 11,000 views in its first hour) for three reasons. People already love the subject. Nobody had published the inside view, so we had to rebuild it ourselves. And the shape is odd enough to stop a scroll. "We had to recreate it" is the strongest sign: it means there is no competing video.</p>
+<hr />
+<h2 id="how-2-the-workflow-step-by-step">2. The workflow, step by step</h2>
+<p>Each video moves through the same eight steps. Steps marked <strong>GATE</strong> wait for Neil's OK before anything else happens. A review card shows every step's state, the latest audio and stills, and <strong>Approve</strong> / <strong>What should change?</strong> buttons. Nothing renders until the gates are passed.</p>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Step</th>
+<th>What happens</th>
+<th>Gate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td><strong>Plan</strong></td>
+<td>Real YouTube search suggestions, 10 title ideas, 2 thumbnail briefs, the first 60 seconds and the ending.</td>
+<td><strong>GATE</strong>: plan OK</td>
+</tr>
+<tr>
+<td>2</td>
+<td><strong>Research</strong></td>
+<td>Who built the rig, which boxes, how many, where they stood. Facts get sorted into "measured", "from a photo", "from Neil" and "our estimate".</td>
+<td></td>
+</tr>
+<tr>
+<td>3</td>
+<td><strong>Script</strong></td>
+<td>One line per shot, written with the "illusion of novelty" method (section 4).</td>
+<td></td>
+</tr>
+<tr>
+<td>4</td>
+<td><strong>Voice + music</strong></td>
+<td>Kokoro TTS narration, cut to the song's bars, mixed and mastered to an mp3.</td>
+<td><strong>GATE</strong>: audio OK</td>
+</tr>
+<tr>
+<td>5</td>
+<td><strong>Models + stills</strong></td>
+<td>Speakers from maker CAD, the stage from photos, heat maps from our own simulation. Each new box gets a model-vs-photo still.</td>
+<td><strong>GATE</strong>: stills OK</td>
+</tr>
+<tr>
+<td>6</td>
+<td><strong>Render</strong></td>
+<td>Frame by frame in headless Chrome. Progress and preview frames show live, and there is a Stop button.</td>
+<td></td>
+</tr>
+<tr>
+<td>7</td>
+<td><strong>Checks</strong></td>
+<td>Missing or blank frames, a contact sheet, a transcript check, the loop join, loudness.</td>
+<td></td>
+</tr>
+<tr>
+<td>8</td>
+<td><strong>Sent</strong></td>
+<td>Phone-size mp4 and thumbnail. Afterwards, the retention graph is matched to shot times.</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<h3>2.1 Plan (the first step)</h3>
+<ul>
+<li><code>explainer plan &lt;slug&gt;</code> pulls real YouTube autocomplete searches for the topic. A local AI model (Qwen, running free on the tower) then writes <code>plan.md</code>, which holds:</li>
+<li>10 titles;</li>
+<li>2 thumbnail briefs;</li>
+<li>the first 60 seconds and the ending;</li>
+<li>a suggested post date.</li>
+<li>The model only gets facts from the card. Anything else has to be marked <strong>(check)</strong>. Our first test invented a festival and a dB number, which is why that rule exists.</li>
+<li>The script is written only after the plan is OK'd.</li>
+</ul>
+<h3>2.2 Research</h3>
+<p>Ask in this order. Each source beats the ones below it:</p>
+<ol>
+<li><strong>The person who was there.</strong> What boxes, how many, where, and what was odd about it. Find his own phone clips first.</li>
+<li><strong>The people who built it.</strong> The sound company's and crew's posts, the event's photos, and DJ-set videos. A drone or wide DJ-set frame is the best ruler: we measured the Long Feng hang spacing off one, using a box of known width for scale.</li>
+<li><strong>The maker.</strong> Spec sheets, rigging manuals, 2D drawings and 3D CAD.</li>
+<li><strong>Deep research for the background story.</strong> ChatGPT and Perplexity (free accounts) gather the history, names and reference photos. Every claim is checked against a source.</li>
+</ol>
+<p>Put every fact about the rig in a table in the episode's README, and mark where it came from. The script says "about" whenever a number is an estimate. Before building, agree the staging in one sentence ("two hangs of seven, subs either side of the booth, right?").</p>
+<h3>2.3 Maker CAD to 3D</h3>
+<p>We never draw a primitive box for a real product.</p>
+<ol>
+<li>Download the maker's 3D DWG (Funktion-One links them on its product pages; Danley has 2D/3D zips).</li>
+<li>Convert it with <strong>ODA File Converter</strong> (free), running headless:
+   <code>xvfb-run -a ODAFileConverter in out ACAD2000 DXF 0 1 "*.dwg"</code></li>
+<li><code>cad/sat_faces.py</code> reads the DXF's 3DSOLID/BODY entities. It turns every face into point loops, sampling the curved edges, and writes the result to JSON.</li>
+<li>In the Three.js scene, <code>solidGeo(...)</code> builds the mesh from that JSON.</li>
+<li>The drawing's locator feet tell you which way a box stacks. For example, the F121's feet are on its sides, so it stacks on its side.</li>
+<li>Watch out for <strong>dummy</strong> models. Some maker solids fill in the hidden parts: they give you the outside and the horn, but not where the drivers are.</li>
+</ol>
+<h3>2.4 See-through cabinets (the "x-ray")</h3>
+<ul>
+<li>Every cabinet wall uses a transparent material. The scene's <code>xray(k)</code> function fades the walls (to about 9 % opacity) and brings up glowing edge lines, so the drivers, horns and folded paths show through.</li>
+<li>The insides come from the best real source we can find, in this order:</li>
+<li>the maker's cutaway or X-ray render;</li>
+<li>teardown photos;</li>
+<li>forum cutaways (for example the diyAudio BC218 thread for Danley subs).</li>
+<li>When the insides are our best guess, the screen says <strong>OUR GUESS</strong>.</li>
+<li>Each driver lights up as it is named. Specs appear as small labels, never as the opening line.</li>
+<li>When a speaker is highlighted, it is highlighted as one whole model.</li>
+</ul>
+<h3>2.5 Coverage and SPL heat maps</h3>
+<ul>
+<li><code>research/sim_*.py</code> (numpy + matplotlib) simulates the field at ear height (1.6 m) over the dance floor:</li>
+<li><strong>Tops:</strong> each box is a source with the maker's dispersion (for example a VX90 is 90° × 13°), adding up incoherently at about 2 kHz. This shows even coverage and dead spots.</li>
+<li><strong>Subs:</strong> the stacks add up coherently, with real delay and polarity, at about 50 Hz. This shows the power alley down the centre and the cancelling stripes either side.</li>
+<li>The result is a texture laid on the floor in 3D. The scene's <code>setField</code> shader can also compute live interference from point sources.</li>
+<li>Show <strong>one band at a time</strong>: the subs alone or the tops alone, never both in one shot. Show the view from above, then from the side.</li>
+<li>On screen it is always labelled <strong>OUR SIM</strong> with its scale. Stakes are real numbers from the sim, never invented ("step 3 m over and the bass drops about 20 dB").</li>
+</ul>
+<h3>2.6 Narration: Kokoro TTS, fit to the song's bars</h3>
+<ul>
+<li><strong>Voice:</strong> Kokoro (kokoro-onnx, free and local), voice <code>bm_george</code>, British English. <code>audio/gen_voices.py</code> holds one line per shot.</li>
+<li>Re-record only some lines with <code>python gen_voices.py voices l02,l05</code>.</li>
+<li>A <code>|</code> in a line adds a spoken pause.</li>
+<li>Spell words the way they should be said ("Long Fang"), and keep the real spelling ("Long Feng") in the captions.</li>
+<li><strong>Beat grid:</strong> we beat-track the song with librosa (for example 112.3 BPM, so one bar is 2.137 s). Then we place the lines so that big moments land on the song's own events: a title on a break, "she got stuck" on a bass dropout, a joke on a silent bar.</li>
+<li><strong>Mix</strong> (<code>audio/mix.py</code>):</li>
+<li>Music ducks smoothly under the voice and comes back full between lines. It never drops to silence.</li>
+<li>Whooshes on cuts, a boom on the title.</li>
+<li>Two songs are joined on a bar, with a fade and an on-beat echo.</li>
+<li>Mastered to about <strong>-14 LUFS</strong>.</li>
+<li><code>mix.py</code> also writes <code>bass.json</code> (the song's band levels on every frame, plus kick times), so the picture pulses with the music.</li>
+<li><strong>Audio first:</strong> Neil approves an audio-only mp3 before any frames are spent. Every script change means new audio.</li>
+</ul>
+<h3>2.7 Captions (hard rule)</h3>
+<ul>
+<li><strong>4 to 6 words on screen at a time</strong>, with the spoken word highlighted, karaoke style.</li>
+<li>Word times come from <strong>whisper.cpp</strong> (large-v3-turbo, <code>-ml 1 -sow</code>), matched to the script text. Check them against frames, because the timings can drift.</li>
+<li>Captions sit at the bottom, one chunk at a time, with no stray single words. The narrator and dialogue look different.</li>
+<li>Captions always match the voice exactly.</li>
+</ul>
+<h3>2.8 Render</h3>
+<ul>
+<li>The picture is <code>index.html</code> + <code>main.js</code> (Three.js). Every frame is a pure function of time, <code>window.renderAt(t)</code>, and shots are keyed to fractions of their spoken line.</li>
+<li><code>build_timeline.py</code> turns the recordings and Whisper word times into shot and caption times (<code>timeline.json</code>).</li>
+<li><code>render.mjs</code> (puppeteer-core) renders frames in headless Chrome, in two halves at once, at about 125 ms a frame. ffmpeg then joins them into a 1080×1920 mp4 plus a phone copy.</li>
+<li><code>build.sh</code> runs it all in the right order: timeline, then mix (which writes <code>bass.json</code>), then render. Use <code>sh build.sh quick</code> for a quick test.</li>
+<li>Changing any spoken line moves every later shot, so it means a full re-render. Don't patch frames by hand.</li>
+<li>Real footage (the person's phone clips, DJ sets) is cut in with ffmpeg. DJ footage gets a smooth lock-on zoom on a face or a wild dancer.</li>
+</ul>
+<h3>2.9 Checks before anything is sent</h3>
+<ul>
+<li><code>check_frames.py</code> finds missing or blank frames. (One render once had its last third blank white.)</li>
+<li>Look at the whole contact sheet at full size, plus a one-frame-per-second sheet of the first 18 s.</li>
+<li>Run a Whisper transcript of every re-recorded line against the script. Test the last words before the loop: the voice once said "thee" there.</li>
+<li><strong>Loop check:</strong> the first frame against the last frame, and the last 7 s plus the first 8 s should read as one sentence.</li>
+<li>Loudness should be about -14 LUFS.</li>
+<li>Say plainly what wasn't checked.</li>
+</ul>
+<hr />
+<h2 id="how-3-retention-rules-how-the-video-must-open">3. Retention rules (how the video must open)</h2>
+<p>These came from watching people leave our first posted video in the first seconds:</p>
+<ol>
+<li><strong>Pick the thumbnail before writing the script.</strong> Frame 1 is the thumbnail. In a loop, the last frame is too.</li>
+<li><strong>Open on motion within the first second.</strong> Parts fly in from outside the frame and lock together by about 1.3 s.</li>
+<li><strong>By about 2.5 s, ask a question the video answers later</strong>, and tease the answer ("hold that thought").</li>
+<li><strong>Nothing lingers.</strong> One idea per line. If the picture already shows it, cut the line in half.</li>
+<li><strong>No dimensions, weights or "here's how it works" up front.</strong> Specs are small labels.</li>
+<li><strong>Something new on screen every few seconds.</strong> The roundup at the end is fast cuts, about 1 s each.</li>
+<li><strong>Smooth, professional camera moves</strong> with eased dollies, orbits, crane-ups to a bird's-eye view, and whip pans. Cuts land on a beat or a word.</li>
+<li><strong>One look all the way through.</strong> Each episode steps slightly down one colour gradient: violet → indigo → teal → jade.</li>
+<li>After posting, get the retention graph and match its dips to the shot times in <code>timeline.json</code>.</li>
+</ol>
+<h2 id="how-4-writing-the-script-the-illusion-of-novelty">4. Writing the script: the illusion of novelty</h2>
+<p>The topic doesn't need to be exciting. It needs to <em>feel new</em>.</p>
+<ol>
+<li><strong>Write the boring version first</strong>, in one line, so you know what not to open with ("the F221 is a horn-loaded sub").</li>
+<li><strong>New reveal by about 2.5 s:</strong> one fact a beginner hasn't heard about a box they've seen ("neither driver points at you").</li>
+<li><strong>Contrast:</strong> what they'd assume, then the flip.</li>
+<li><strong>Stakes</strong> as a real number on screen: what goes wrong without it.</li>
+<li><strong>Bullseye proof:</strong> the maker's spec sheet, the drawing, or the person's own footage, on screen as a small source card.</li>
+</ol>
+<p>End on a surprise.</p>
+<hr />
+<h2 id="how-5-tools-skills-and-plugins-all-free">5. Tools, skills and plugins (all free)</h2>
+<h3>Programs</h3>
+<table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Claude Code</strong></td>
+<td>The AI agent that does the building, research, scripts and code</td>
+</tr>
+<tr>
+<td><strong>Three.js</strong></td>
+<td>The 3D scene: speakers, stage, crowd, heat-map floor</td>
+</tr>
+<tr>
+<td><strong>Node.js + puppeteer-core + headless Chrome</strong></td>
+<td>Renders the frames</td>
+</tr>
+<tr>
+<td><strong>ffmpeg</strong> (8.1 static, plus Ubuntu's build with VAAPI for GPU encoding)</td>
+<td>Cutting, joining, encoding, loudness</td>
+</tr>
+<tr>
+<td><strong>ODA File Converter</strong></td>
+<td>Maker DWG → DXF</td>
+</tr>
+<tr>
+<td><strong>Python: numpy, matplotlib, librosa</strong></td>
+<td>CAD parser, SPL simulation, beat tracking, mixing</td>
+</tr>
+<tr>
+<td><strong>Kokoro TTS (kokoro-onnx)</strong></td>
+<td>Narration voice</td>
+</tr>
+<tr>
+<td><strong>whisper.cpp</strong> (large-v3-turbo, Vulkan GPU build)</td>
+<td>Word timings for captions, transcript checks</td>
+</tr>
+<tr>
+<td><strong>yt-dlp</strong></td>
+<td>Grab songs and reference clips</td>
+</tr>
+<tr>
+<td><strong>Local LLM (Qwen, llama.cpp)</strong></td>
+<td>Plan drafts, free and on our own machine</td>
+</tr>
+<tr>
+<td><strong>ChatGPT / Perplexity (free accounts)</strong></td>
+<td>Deep research and reference images</td>
+</tr>
+<tr>
+<td><strong>Blender</strong> (optional)</td>
+<td>Heavier model work</td>
+</tr>
+</tbody>
+</table>
+<h3>Claude Code skills</h3>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>threejs-*</code> (13 skills, CloudAI-X/threejs-skills)</td>
+<td>Current Three.js knowledge for 3D scenes and animation</td>
+</tr>
+<tr>
+<td><code>ffmpeg-skill</code> (kajisho5)</td>
+<td>40+ local FFmpeg tools: trim, reframe, captions, exports</td>
+</tr>
+<tr>
+<td><code>shorts</code> (claude-shorts)</td>
+<td>Long video → vertical shorts with animated captions</td>
+</tr>
+<tr>
+<td><code>hyperframes</code> (HeyGen HyperFrames, free core, telemetry off)</td>
+<td>Videos and motion graphics built from HTML, such as an animated map intro</td>
+</tr>
+<tr>
+<td>Motion skills (iart-ai/motion-skills)</td>
+<td>Kinetic type, lower thirds, explainer graphics</td>
+</tr>
+<tr>
+<td>Remotion skills (official)</td>
+<td>Videos in React code (free for small teams)</td>
+</tr>
+<tr>
+<td><code>ghost-editor</code></td>
+<td>Talking-head take → finished reel (for the promo side)</td>
+</tr>
+<tr>
+<td><code>funktion-one-explainers</code> (our own)</td>
+<td>Plan first, script only after the OK, end on a surprise</td>
+</tr>
+</tbody>
+</table>
+<p>Reading list: zhuyansen/awesome-claude-video-skills.</p>
+<p><strong>Left out because they need paid services:</strong> ElevenLabs, HeyGen cloud, fal, Kling, OpenMontage, video-use, paid Remotion licences.</p>
+<h3>Optional extras</h3>
+<ul>
+<li><strong>galleon-sfx</strong>: free CC0 sound effects (risers, hits, glitches) for a separate SFX version. The plain version stays the default.</li>
+<li><strong>Lock-on zoom</strong> (<code>lock.py</code>): tracks a face or dancer smoothly in DJ footage.</li>
+</ul>
+<hr />
+<h2 id="how-6-hardware">6. Hardware</h2>
+<ul>
+<li><strong>The tower:</strong> Ubuntu, AMD Radeon 7800 XT. It runs the voices, Whisper, the local AI, GPU encoding and most renders. Heavy jobs wait their turn in one queue, so the machine is never overloaded.</li>
+<li><strong>A Windows laptop:</strong> builds, second-half renders and file prep.</li>
+<li>No cloud GPUs.</li>
+</ul>
+<hr />
+<h2 id="how-7-house-rules">7. House rules</h2>
+<ul>
+<li><strong>Free tools only.</strong> No paid keys, credits or subscriptions.</li>
+<li><strong>Models only from maker CAD and real photos.</strong> Never guess hardware. Identify every box from the footage itself, using its front pattern and its width-to-height ratio against a box of known size. People's first name for a box can be wrong.</li>
+<li><strong>Say what's a guess.</strong> Mark it on screen as OUR GUESS or OUR SIM, and say "about" in the voice.</li>
+<li><strong>Credit the people.</strong> Tag the sound company, the builders, the DJs and whoever shot the footage.</li>
+<li><strong>Gates:</strong> plan → audio → stills → render. No full render before the OKs.</li>
+<li><strong>Change only what was asked for</strong> once a cut is liked. Keep the notes numbered and tick them off.</li>
+</ul>
+<hr /></div>
+    </section>
+
+    <section class="group" id="songs"><header><h2>Neil's original songs</h2><span class="pill notes">13 tracks</span></header>
+      <div class="doc">
+        <p>Neil's own tracks, and the only music in our videos. They are his: please ask before using one in anything that gets posted.</p>
+        <ol class="songs"><li>Inspired by NomadSim <span class="len">1:34</span></li><li>Inspired by NomadSim (1) <span class="len">1:36</span></li><li>Inspired by NomadSim (2) <span class="len">1:36</span></li><li>Inspired by NomadSim (3) <span class="len">1:53</span></li><li>Inspired by NomadSim (4) <span class="len">1:23</span></li><li>Inspired by NomadSim (5) <span class="len">0:52</span></li><li>Inspired by NomadSim (6) <span class="len">1:43</span></li><li>Inspired by NomadSim (7) <span class="len">1:09</span></li><li>Inspired by NomadSim (8) <span class="len">1:09</span></li><li>Inspired by NomadSim (9) <span class="len">1:10</span></li><li>8-Bit Dungeon Dash <span class="len">0:43</span></li><li>8-Bit Festival Run <span class="len">0:56</span></li><li>Dungeon Depths <span class="len">2:06</span></li></ol>
+        <a class="btn" href="music/neil-deleo-original-songs.zip" download>Download all songs (zip)</a>
+      </div>
+    </section>
+
+    <p class="foot">Made by Neil De'Leo with free tools. Please don't repost the in-progress videos.</p>
+  </main>
+</div>
+</body>
+</html>
